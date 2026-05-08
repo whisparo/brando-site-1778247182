@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل أكسسوارات</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.0.8/css/tailwind.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+        }
+        .glassmorphism {
+            backdrop-filter: blur(20px);
+        }
+        .glassmorphism-dark {
+            background-color: rgb(22, 22, 25);
+        }
+    </style>
+</head>
+<body class="glassmorphism">
+    <nav class="sticky top-0 z-10 h-16 bg-transparent glassmorphism-dark" role="navigation">
+        <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">
+                محل أكسسوارات
+            </a>
+            <div class="lg:flex hidden items-center space-x-2">
+                <button class="text-sm text-gray-400 hover:text-gray-100">خدمات</button>
+                <button class="text-sm text-gray-400 hover:text-gray-100">حولنا</button>
+            </div>
+        </div>
+    </nav>
+    <section class="h-screen" style="background-image: url('https://source.unsplash.com/featured/?محل+اكسسوارات'); background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center;">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <h1 class="text-3xl font-bold text-white tracking-wide">اكتشف العالم من خلال اكسسواراتنا</h1>
+            <p class="text-lg text-white">اكتشف عالم اكسسوارات الحقيقي</p>
+            <button class="py-2 px-4 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded">ابدأ</button>
+        </div>
+    </section>
+    <section class="py-16 text-gray-600">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl font-bold">خدماتنا</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <figure class="w-full aspect-video bg-cover bg-center rounded-t-md" style="background-image: url('https://source.unsplash.com/featured/?اكسسوارات');"></figure>
+                    <figcaption class="py-4 px-6">
+                        <h3 class="text-lg font-bold">اكسسوارات الفاخرة</h3>
+                        <p class="text-gray-600">اكتشف عالم الاكسسوارات الفاخرة</p>
+                    </figcaption>
+                </div>
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <figure class="w-full aspect-video bg-cover bg-center rounded-t-md" style="background-image: url('https://source.unsplash.com/featured/?اكسسوارات-صمايم');"></figure>
+                    <figcaption class="py-4 px-6">
+                        <h3 class="text-lg font-bold">اكسسوارات صمايم</h3>
+                        <p class="text-gray-600">اكتشف عالم الاكسسوارات الصمايم</p>
+                    </figcaption>
+                </div>
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <figure class="w-full aspect-video bg-cover bg-center rounded-t-md" style="background-image: url('https://source.unsplash.com/featured/?اكسسوارات-دعاية');"></figure>
+                    <figcaption class="py-4 px-6">
+                        <h3 class="text-lg font-bold">اكسسوارات دعاية</h3>
+                        <p class="text-gray-600">اكتشف عالم الاكسسوارات الدعايا</p>
+                    </figcaption>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="py-4 bg-gray-800 text-gray-300 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p>&copy; 2023 صُنع بذكاء بواسطة براندو</p>
+        </div>
+        <div class="absolute bottom-4 right-4">
+            <a href="#" target="_blank" class="text-green-500 hover:text-green-700 transition duration-300 ease-in-out">
+                <i class="fa-brands fa-whatsapp" style="font-size: 2rem;"></i>
+            </a>
+        </div>
+    </footer>
+    <div class="absolute bottom-0 right-0 m-4">
+        <a href="#" target="_blank" class="bg-white hover:bg-gray-200 py-2 px-4 text-sm text-gray-600 font-bold rounded">
+            تواصل معنا
+        </a>
+    </div>
+    <form class="py-16 text-gray-600" action="#" method="POST">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold">ابق على تواصل معنا</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <label class="py-2 px-4 text-gray-600 text-sm font-bold">الإسم الأول</label>
+                    <input type="text" class="py-2 px-4 bg-gray-100 border border-gray-300 rounded focus:ring-indigo-500 focus:border-indigo-500" placeholder="أدخل اسمك">
+                </div>
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <label class="py-2 px-4 text-gray-600 text-sm font-bold">الإسم الثاني</label>
+                    <input type="text" class="py-2 px-4 bg-gray-100 border border-gray-300 rounded focus:ring-indigo-500 focus:border-indigo-500" placeholder="أدخل اسمك">
+                </div>
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <label class="py-2 px-4 text-gray-600 text-sm font-bold">الأيميل</label>
+                    <input type="email" class="py-2 px-4 bg-gray-100 border border-gray-300 rounded focus:ring-indigo-500 focus:border-indigo-500" placeholder="أدخل إيميلك">
+                </div>
+                <div class="bg-white rounded-md shadow-md hover:shadow-lg transition duration-300 ease-in-out">
+                    <label class="py-2 px-4 text-gray-600 text-sm font-bold">الرقم الهاتفي</label>
+                    <input type="tel" class="py-2 px-4 bg-gray-100 border border-gray-300 rounded focus:ring-indigo-500 focus:border-indigo-500" placeholder="أدخل رقم هاتفك">
+                </div>
+            </div>
+            <button class="py-2 px-4 bg-gray-800 hover:bg-gray-900 text-white font-bold rounded">ارسال</button>
+        </div>
+    </form>
+</body>
+</html>
